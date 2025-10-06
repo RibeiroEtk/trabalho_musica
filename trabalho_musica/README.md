@@ -1,6 +1,6 @@
  Player de Música Acessível — *Luan City 2.0*
 
-Este projeto foi desenvolvido como parte do TDE da disciplina de Desenvolvimento Mobile, com foco em **acessibilidade (a11y)**.
+Este projeto foi desenvolvido como parte do TDE da disciplina de Mobile Framework
 
 A interface do player foi inspirada no álbum *Luan City 2.0* do cantor **Luan Santana**
 ##  Objetivo
